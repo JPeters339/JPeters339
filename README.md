@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+🔭 I’m currently working on learning resources for devops skills. <br>
+⚡ Fun fact: Music makes life better.
+
 <!--
 **JPeters339/JPeters339** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
